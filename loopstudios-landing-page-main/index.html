@@ -10,75 +10,248 @@
 
   
   <style>
+    @import url('https://fonts.googleapis.com/css2?family=Alata&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
     html, body{
       width: 100vw;
       height: 100vh;
       padding: 0;
       margin: 0;
+      font-family: "Alata", sans-serif;
+  font-weight: 400;
+  font-style: normal;
      
     }
     header{
       background-image: url(images/desktop/image-hero.jpg);
       background-size: cover;
       background-repeat: no-repeat;
-      height: 50%;
+      height: 92%;
       width: 100%;
+      display: flex;
+      flex-direction: column;
+     font-family: "Alata", sans-serif;
+  font-weight: 400;
+  font-style: normal;
     }
     header nav{
       width: 100%;
-      height: 30%;
+      height: 50%;
       display: flex;
-      
+      text-decoration: none;
+      list-style: none;
       flex-direction: row;
+      justify-content: right;
+      align-items: center;
+      margin-left: -375px;
+      margin-top: 75px;
+    }
+    .rt{
+      width: 72%;
+      height: 50%;
+      display: flex;
+
+    
+      
+
+      
+    }
+    .lt{
+      width: 27%;
+      height: 50%;
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+
+     
+    }
+    .lt img{
+      margin-right: 50px;
+      margin-top: 75px;
+    }
+    .upper{
+      width: 100%;
+      height: 40%;
+      display: flex;
     }
     header ul{
+      list-style: none;
       display: flex;
       flex-direction: row;
-      text-decoration: none;
-      text
+      
     }
-    .nav a{
+    
+    header a{
       text-decoration: none;
+      color: white;
+      padding: 10px;
+    }
+    .dowwner{
+      width: 100%;
+      height: 60%;
+      display: flex;
+      
+    }
+    .bord{
+      padding-left: 20px;
+      border: 2px white solid;
+      width: 700px;
+      height: 350px;
+      margin-left: 160px;
+      margin: 100px;
+      margin-bottom: 100px;
+      margin-top: 0;
+      font-size: 68px;
+      font-family: "Josefin Sans", sans-serif;
+      font-optical-sizing:  auto;
+      font-weight: 300;
+      font-style: normal;
+      font-size: 80px;
+      display: flex;
+      align-items: center;
+      margin-left: 250px;
 
     }
+    .bord p{
+      color: white;
+      margin: 0;
+      padding: 20px;
+    }
+    .up{
+      width: 100%;
+      height: 60%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 150px;
+    }
+    .new-lined::after{
+      content: "";
+      display: block;
+    }
+    .vr{
+      width: 100%;
+      height: 40%;
+      display: flex;
+      
+      align-items: center;
+
+    }
+    .vrt{
+      width: 40%;
+      height: 40%;
+      background-color: white;
+      
+
+    }
+    
+    .vr img{
+      width: 900px;
+      margin-left: 200px;
+    }
+    .vrt h1{
+      
+      
+     
+      font-size: 68px;
+      font-family: "Josefin Sans", sans-serif;
+      font-optical-sizing:  auto;
+      font-weight: 300;
+      font-style: normal;
+      font-size: 60px;
+      color: black;
+      
+    }
+    .vrt{
+      color: gray;
+      margin: 0;
+      padding: 0;
+      position: absolute;
+      padding: 50px;
+      padding-left: 100px ;
+      margin-top: 350px;
+      margin-left: 800px;
+    }
+    .mid{
+      width: 100%;
+      height: 60%;
+      margin-top: 200px;
+    }
+    .mid h1{
+      font-size: 68px;
+      font-family: "Josefin Sans", sans-serif;
+      font-optical-sizing:  auto;
+      font-weight: 300;
+      font-style: normal;
+      font-size: 50px;
+      color: black;
+    }
+    .mid a{
+      text-decoration: none;
+      color: black;
+    }
+    .mud{
+      width: 100%;
+      height: 15%;
+      display: flex;
+      
+      align-items: center;
+    }
+    .mud a{
+      
+      
+
+    }
+    
     .attribution { font-size: 11px; text-align: center; }
     .attribution a { color: hsl(228, 45%, 44%); }
   </style>
 </head>
 <body>
   <header>
-    <nav><ul>
-      <li><a href="#"><img class="Loopstudios" src="images/logo.svg" width="200px" height="50px"></a></li>
-    <li><a href="#">About</a></li>
-     <li><a href="#">Careers</a></li>
-      <li><a href="#">Events</a></li>
-       <li><a href="#">Products</a></li>
+<div class="upper"><div class="lt"><a href="#"><img class="Loopstudios" src="images/logo.svg" width="200px" height="35px"></a></div>
+  <div class="rt">
+    <nav>
+      <ul>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Events</a></li>
+        <li><a href="#">Products</a></li>
         <li><a href="#">Support</a></li>
-  
- 
- 
-  
-    </ul></nav>
-    
-  </header>
+      </ul>
+    </nav>
+  </div>
+</div>
+<div class="downer">
+  <div class="bord"><p>IMMERSIVE EXPERIENCES THAT DELIVER</p></div>
+</div>
+    </header>
   <main>
-    <section class="up"></section>
+    <section class="up">
+      <div class="vr"><img src="images/desktop/image-interactive.jpg" alt=""></div>
+      <div class="vrt"><h1>THE LEADER IN INTERACTIVE VR</h1>
+
+  <span class="new-lined">Founded in 2011, Loopstudios has been producing world-class virtual reality</span>
+  <span class="new-lined">projects for some of the best companies around the</span>
+  <span class="new-lined">globe. Our award-winning creations have transformed</span>
+  <span class="new-lined">businesses through digital experiences that bind to their brand.</span> 
+        
+    </div>
+    </section>
+    <section class="mid">
+     <div class="mud"><p><h1>OUR CREATIONS</h1></p><a href="#">SEE ALL</a></div>
+    </section>
 
   </main>
   
 
-  Immersive experiences that deliver
+  
 
-  The leader in interactive VR
+  
 
-  Founded in 2011, Loopstudios has been producing world-class virtual reality 
-  projects for some of the best companies around the globe. Our award-winning 
-  creations have transformed businesses through digital experiences that bind 
-  to their brand.
+  
 
-  Our creations
-
-  See all
+  
 
   Deep earth
   Night arcade
@@ -88,7 +261,8 @@
   Pocket borealis
   The curiosity
   Make it fisheye
-<footer>About
+<footer>
+  About
   Careers
   Events
   Products
